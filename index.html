@@ -6,62 +6,227 @@
   <meta name="viewport"
         content="width=device-width, initial-scale=1.0">
 
-  <title>Joonha Kim | Personal Website</title>
+  <title>Joonha Kim | Hanyang University</title>
 
   <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
-      font-family: Arial, sans-serif;
-      background: #f5f7fa;
-      color: #333;
-      text-align: center;
       margin: 0;
-      padding: 60px 20px;
+      font-family: Arial, sans-serif;
+      background: #ffffff;
+      color: #333;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #17365d;
+      color: white;
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .site-title {
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 22px;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      max-width: 950px;
+      margin: auto;
+      padding: 55px 25px;
     }
 
     h1 {
-      color: #2563eb;
-      font-size: 40px;
+      font-size: 42px;
+      color: #17365d;
+      margin-bottom: 12px;
     }
 
-    p {
+    h2 {
+      font-size: 27px;
+      color: #17365d;
+      border-bottom: 2px solid #ddd;
+      padding-bottom: 10px;
+    }
+
+    section {
+      margin-bottom: 65px;
+    }
+
+    .intro {
       font-size: 18px;
-      line-height: 1.6;
     }
 
     a {
-      color: #2563eb;
-      text-decoration: none;
+      color: #1769aa;
     }
 
-    .container {
-      max-width: 700px;
-      margin: auto;
+    .button {
+      display: inline-block;
+      background: #17365d;
+      color: white;
+      padding: 11px 22px;
+      text-decoration: none;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+
+    .button:hover {
+      background: #285487;
+    }
+
+    footer {
+      text-align: center;
+      background: #f4f6f8;
+      padding: 25px;
+      font-size: 14px;
+      color: #666;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        padding: 20px;
+      }
+
+      nav a {
+        margin: 0 15px 0 0;
+      }
+
+      h1 {
+        font-size: 34px;
+      }
+
+      main {
+        padding: 35px 20px;
+      }
     }
   </style>
 </head>
 
 <body>
-  <div class="container">
 
-    <h1>Joonha Kim</h1>
+  <header>
+    <div class="site-title">Joonha Kim</div>
 
-    <h2>About Me</h2>
-    <p>
-      Welcome to my personal website!
-    </p>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#cv">CV</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-    <h2>My Interests</h2>
-    <p>
-      Science, Technology, and Programming
-    </p>
+  <main>
 
-    <h2>Contact</h2>
-    <p>
-      <a href="https://github.com/joonha925">
-        My GitHub Profile
+    <section id="home">
+      <h1>Joonha Kim</h1>
+
+      <div class="intro">
+        <p>
+          Hi! I am a student at
+          Hanyang University.
+        </p>
+
+        <p>
+          I am interested in travel behavior.
+        </p>
+
+        <p>
+          I received my M.S. in Transportation
+          Engineering from Hanyang University,
+          where I conducted research under
+          the supervision of Prof. Gunwoo Lee.
+        </p>
+      </div>
+    </section>
+
+    <section id="research">
+      <h2>Research Interests</h2>
+
+      <p>
+        Travel Behavior
+      </p>
+
+      <h2>Research Projects</h2>
+
+      <p>
+        Information about research projects
+        will be added here.
+      </p>
+    </section>
+
+    <section id="publications">
+      <h2>Publications</h2>
+
+      <p>
+        View my publications page.
+      </p>
+
+      <a class="button"
+         href="https://sites.google.com/hanyang.ac.kr/joonhakim/research"
+         target="_blank"
+         rel="noopener noreferrer">
+        View Publications
       </a>
-    </p>
+    </section>
 
-  </div>
+    <section id="cv">
+      <h2>Curriculum Vitae</h2>
+
+      <p>
+        Download or view my academic CV.
+      </p>
+
+      <a class="button"
+         href="https://drive.google.com/file/d/1X0iR3X3HmgjYtHi0nwSdz6cgRMaNHNXI/view"
+         target="_blank"
+         rel="noopener noreferrer">
+        View CV
+      </a>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+
+      <p>
+        Email:
+        <a href="mailto:rlawnasgk@hanyang.ac.kr">
+          rlawnasgk@hanyang.ac.kr
+        </a>
+      </p>
+
+      <p>
+        Hanyang University
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    © 2026 Joonha Kim. All rights reserved.
+  </footer>
+
 </body>
 </html>
