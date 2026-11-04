@@ -5,20 +5,63 @@
   <meta charset="UTF-8">
   <meta name="viewport"
         content="width=device-width, initial-scale=1.0">
-  <title>My Website</title>
+
+  <title>Joonha Kim | Personal Website</title>
+
   <style>
     body {
       font-family: Arial, sans-serif;
+      background: #f5f7fa;
+      color: #333;
       text-align: center;
-      margin: 80px 20px;
-      background: #f5f5f5;
+      margin: 0;
+      padding: 60px 20px;
     }
-    h1 { color: #333; }
-    p { color: #666; }
+
+    h1 {
+      color: #2563eb;
+      font-size: 40px;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    a {
+      color: #2563eb;
+      text-decoration: none;
+    }
+
+    .container {
+      max-width: 700px;
+      margin: auto;
+    }
   </style>
 </head>
+
 <body>
-  <h1>Welcome to My Website</h1>
-  <p>This website is hosted on GitHub Pages.</p>
+  <div class="container">
+
+    <h1>Joonha Kim</h1>
+
+    <h2>About Me</h2>
+    <p>
+      Welcome to my personal website!
+    </p>
+
+    <h2>My Interests</h2>
+    <p>
+      Science, Technology, and Programming
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      <a href="https://github.com/joonha925">
+        My GitHub Profile
+      </a>
+    </p>
+
+  </div>
 </body>
 </html>
