@@ -1,135 +1,110 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport"
-        content="width=device-width, initial-scale=1.0">
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Joonha Kim at Hanyang University. Research interests include travel behavior.">
   <title>Joonha Kim | Hanyang University</title>
-
   <style>
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
+    * { box-sizing: border-box; }
 
     body {
       margin: 0;
-      font-family: Arial, sans-serif;
-      background: #ffffff;
-      color: #333;
-      line-height: 1.7;
+      background: #fff;
+      color: #292929;
+      font: 1rem/1.65 Arial, sans-serif;
     }
 
-    header {
-      background: #17365d;
-      color: white;
-      padding: 22px 8%;
+    a { color: #4e6277; }
+    a:hover { color: #263b52; }
+    a:focus-visible { outline: 2px solid #1769aa; outline-offset: 4px; }
+
+    .skip {
+      position: absolute;
+      top: .5rem;
+      left: .5rem;
+      padding: .4rem .8rem;
+      background: #fff;
+      transform: translateY(-160%);
+    }
+
+    .skip:focus { transform: none; }
+
+    nav, main {
+      width: min(100% - 3rem, 72rem);
+      margin-inline: auto;
+    }
+
+    nav {
       display: flex;
-      justify-content: space-between;
-      align-items: center;
+      justify-content: flex-end;
       flex-wrap: wrap;
-      gap: 15px;
+      gap: .25rem 1.6rem;
+      padding-block: 1rem;
     }
 
-    .site-title {
-      font-size: 22px;
-      font-weight: bold;
+    nav a { text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+
+    main { padding-block: 2rem 4rem; }
+    section, [id] { scroll-margin-top: 1rem; }
+
+    h1, h2, h3 {
+      color: #4e6277;
+      line-height: 1.25;
     }
 
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin-left: 22px;
+    h1, h2 { font-size: 1.5rem; }
+    h1 { margin: 0 0 1.4rem; }
+    h2 { margin: 0 0 .9rem; }
+    h3 { margin: 0 0 .5rem; font-size: 1.15rem; }
+    p { margin: 0 0 .9rem; }
+
+    .columns {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: 3rem;
     }
 
-    nav a:hover {
-      text-decoration: underline;
-    }
-
-    main {
-      max-width: 950px;
-      margin: auto;
-      padding: 55px 25px;
-    }
-
-    h1 {
-      font-size: 42px;
-      color: #17365d;
-      margin-bottom: 12px;
-    }
-
-    h2 {
-      font-size: 27px;
-      color: #17365d;
-      border-bottom: 2px solid #ddd;
-      padding-bottom: 10px;
-    }
-
-    section {
-      margin-bottom: 65px;
-    }
-
-    .intro {
-      font-size: 18px;
-    }
-
-    a {
-      color: #1769aa;
-    }
+    .intro { grid-column: 2; }
+    .intro-links { margin-top: 1.6rem; }
+    .intro-links > * { margin-bottom: .65rem; }
 
     .button {
       display: inline-block;
-      background: #17365d;
-      color: white;
-      padding: 11px 22px;
+      border-radius: 3px;
+      padding: .35rem .8rem;
+      background: #506175;
+      color: #fff;
       text-decoration: none;
-      border-radius: 5px;
-      margin-top: 10px;
     }
 
-    .button:hover {
-      background: #285487;
-    }
+    .button:hover { background: #35495f; color: #fff; }
+    .details { margin-top: 3.75rem; }
+    .details section + section { margin-top: 2rem; }
 
     footer {
+      border-top: 1px solid #e4e8ec;
+      padding: 1.4rem;
+      color: #4e6277;
       text-align: center;
-      background: #f4f6f8;
-      padding: 25px;
-      font-size: 14px;
-      color: #666;
+      font-size: .875rem;
     }
 
-    @media (max-width: 600px) {
-      header {
-        padding: 20px;
-      }
-
-      nav a {
-        margin: 0 15px 0 0;
-      }
-
-      h1 {
-        font-size: 34px;
-      }
-
-      main {
-        padding: 35px 20px;
-      }
+    @media (max-width: 680px) {
+      nav, main { width: calc(100% - 2rem); }
+      nav { justify-content: flex-start; gap: .3rem 1rem; }
+      .columns { grid-template-columns: minmax(0, 1fr); row-gap: 2rem; }
+      .intro { grid-column: 1; }
+      .details { margin-top: 2.5rem; }
     }
   </style>
 </head>
-
 <body>
+  <a class="skip" href="#home">Skip to main content</a>
 
   <header>
-    <div class="site-title">Joonha Kim</div>
-
-    <nav>
+    <nav aria-label="Main navigation">
       <a href="#home">Home</a>
       <a href="#research">Research</a>
       <a href="#publications">Publications</a>
@@ -138,95 +113,62 @@
     </nav>
   </header>
 
-  <main>
+  <main id="home" tabindex="-1">
+    <h1>Joonha Kim</h1>
 
-    <section id="home">
-      <h1>Joonha Kim</h1>
-
+    <div class="columns">
       <div class="intro">
+        <p>Hi! I am a student at Hanyang University.</p>
+        <p>I am interested in travel behavior.</p>
         <p>
-          Hi! I am a student at
-          Hanyang University.
+          I received my M.S. in Transportation Engineering from Hanyang University,
+          where I conducted research under the supervision of Prof. Gunwoo Lee.
         </p>
 
-        <p>
-          I am interested in travel behavior.
-        </p>
-
-        <p>
-          I received my M.S. in Transportation
-          Engineering from Hanyang University,
-          where I conducted research under
-          the supervision of Prof. Gunwoo Lee.
-        </p>
+        <div class="intro-links">
+          <h3><a href="#publications">Recent Publications</a></h3>
+          <p>
+            <a class="button" href="https://drive.google.com/file/d/1X0iR3X3HmgjYtHi0nwSdz6cgRMaNHNXI/view?usp=sharing">Joonha Kim CV</a>
+          </p>
+          <p>Email: <a href="mailto:rlawnasgk@hanyang.ac.kr">rlawnasgk@hanyang.ac.kr</a></p>
+        </div>
       </div>
-    </section>
+    </div>
 
-    <section id="research">
-      <h2>Research Interests</h2>
+    <div class="columns details">
+      <div>
+        <section id="research">
+          <h2>Research Projects</h2>
+          <p>Information about research projects will be added here.</p>
+          <h3>Research Interests</h3>
+          <p>Travel Behavior</p>
+        </section>
 
-      <p>
-        Travel Behavior
-      </p>
+        <section id="publications">
+          <h2>Publications</h2>
+          <p>
+            <a href="https://sites.google.com/hanyang.ac.kr/joonhakim/research">Original Google Sites research page</a>
+            (contains template examples).
+          </p>
+        </section>
+      </div>
 
-      <h2>Research Projects</h2>
+      <div>
+        <section id="cv">
+          <h2>Curriculum Vitae</h2>
+          <p>Download or view my academic CV.</p>
+          <a class="button" href="https://drive.google.com/file/d/1X0iR3X3HmgjYtHi0nwSdz6cgRMaNHNXI/view?usp=sharing">View CV</a>
+        </section>
 
-      <p>
-        Information about research projects
-        will be added here.
-      </p>
-    </section>
-
-    <section id="publications">
-      <h2>Publications</h2>
-
-      <p>
-        View my publications page.
-      </p>
-
-      <a class="button"
-         href="https://sites.google.com/hanyang.ac.kr/joonhakim/research"
-         target="_blank"
-         rel="noopener noreferrer">
-        View Publications
-      </a>
-    </section>
-
-    <section id="cv">
-      <h2>Curriculum Vitae</h2>
-
-      <p>
-        Download or view my academic CV.
-      </p>
-
-      <a class="button"
-         href="https://drive.google.com/file/d/1X0iR3X3HmgjYtHi0nwSdz6cgRMaNHNXI/view"
-         target="_blank"
-         rel="noopener noreferrer">
-        View CV
-      </a>
-    </section>
-
-    <section id="contact">
-      <h2>Contact</h2>
-
-      <p>
-        Email:
-        <a href="mailto:rlawnasgk@hanyang.ac.kr">
-          rlawnasgk@hanyang.ac.kr
-        </a>
-      </p>
-
-      <p>
-        Hanyang University
-      </p>
-    </section>
-
+        <section id="contact">
+          <h2>Contact</h2>
+          <p>Email: <a href="mailto:rlawnasgk@hanyang.ac.kr">rlawnasgk@hanyang.ac.kr</a></p>
+          <p>Hanyang University</p>
+        </section>
+      </div>
+    </div>
   </main>
 
-  <footer>
-    © 2026 Joonha Kim. All rights reserved.
-  </footer>
-
+  <footer>© 2026 Joonha Kim. All rights reserved.</footer>
 </body>
 </html>
