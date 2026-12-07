@@ -30,7 +30,14 @@
 
 .project-layout { grid-template-columns: minmax(0, .95fr) minmax(0, 1.15fr); }
 .project-materials figure { max-width: none; margin: 0 0 .7rem; }
-.project-materials p { font-size: .9rem; }
+.project-map {
+  border: 1px solid var(--divider);
+  background: #fff;
+}
+
+/* Mask the uneven frame baked into the poster crop. */
+.project-map img { clip-path: inset(.8%); }
+.project-materials p { margin: 0; font-size: .9rem; }
 .other-projects { margin-top: 2rem; padding-top: 1.7rem; border-top: 1px solid var(--divider); }
 .other-projects article + article { margin-top: 0; }
 .research-page > section:not(#research) { max-width: 58rem; }
