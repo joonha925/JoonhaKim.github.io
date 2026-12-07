@@ -1,7 +1,6 @@
 .research-page {
   width: min(calc(100% - 3rem), 70rem);
   max-width: none;
-  font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   line-height: 1.7;
 }
 
