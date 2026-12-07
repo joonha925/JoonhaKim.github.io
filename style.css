@@ -82,19 +82,46 @@ h2 { margin: 0 0 1rem; font-size: 1.55rem; letter-spacing: -.025em; }
 h3 { margin: 0 0 .6rem; font-size: 1.2rem; }
 p { margin: 0 0 .9rem; }
 
-.home h1 { text-align: center; }
+.home h1 {
+  font-size: clamp(2.15rem, 5vw, 3.55rem);
+  text-align: center;
+}
 figure { margin: 0; }
 figure img { display: block; width: 100%; height: auto; }
+
+.profile {
+  overflow: hidden;
+}
 
 .profile img {
   aspect-ratio: 2.15;
   object-fit: cover;
   object-position: center 61%;
+  transform: scale(1.2);
+  transform-origin: center 58%;
 }
 
-.intro {
-  width: min(100%, 41rem);
-  margin: clamp(2rem, 5vw, 3.5rem) auto 0;
+.home-details {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  gap: clamp(1.75rem, 5vw, 4rem);
+  margin-top: clamp(2rem, 5vw, 3.5rem);
+}
+
+.education ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.education-honor {
+  display: block;
+  color: var(--muted);
+  font-size: .9em;
+}
+
+@media (max-width: 760px) {
+  .home-details { grid-template-columns: minmax(0, 1fr); }
 }
 
 .intro-links { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; margin-top: 1.15rem; }
