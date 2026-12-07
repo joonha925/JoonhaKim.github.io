@@ -5,14 +5,24 @@
 }
 
 .research-page h1 {
-  font-size: clamp(2.3rem, 5vw, 3.6rem);
+  margin-bottom: 1.1rem;
+  font-size: clamp(1.85rem, 3.8vw, 2.55rem);
   font-weight: 700;
 }
 
-.research-page h2 { margin-bottom: 1.3rem; }
+.research-page h2 { margin-bottom: 1.1rem; }
+
+#research > h2 {
+  color: var(--muted);
+  font-size: .875rem;
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
 .research-page h3 {
   margin-bottom: .7rem;
-  font-size: clamp(1.3rem, 2.2vw, 1.65rem);
+  font-size: clamp(1.25rem, 2vw, 1.5rem);
   font-weight: 700;
   letter-spacing: -.025em;
 }
@@ -28,7 +38,9 @@
   align-items: start;
 }
 
-.project-layout { grid-template-columns: minmax(0, .95fr) minmax(0, 1.15fr); }
+.project-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 40%); }
+.project-description { max-width: 39rem; }
+.project-materials { width: 100%; max-width: 25rem; }
 .project-materials figure { max-width: none; margin: 0 0 .7rem; }
 .project-map {
   border: 1px solid var(--divider);
@@ -36,9 +48,9 @@
 }
 
 /* Mask the uneven frame baked into the poster crop. */
-.project-map img { clip-path: inset(.8%); }
+.project-map img { clip-path: inset(.8% .8% 1.5%); }
 .project-materials p { margin: 0; font-size: .9rem; }
-.other-projects { margin-top: 2rem; padding-top: 1.7rem; border-top: 1px solid var(--divider); }
+.other-projects { margin-top: 1.5rem; padding-top: 1.4rem; border-top: 1px solid var(--divider); }
 .other-projects article + article { margin-top: 0; }
 .research-page > section:not(#research) { max-width: 58rem; }
 
