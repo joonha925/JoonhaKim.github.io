@@ -124,8 +124,67 @@ figure img { display: block; width: 100%; height: auto; }
   .home-details { grid-template-columns: minmax(0, 1fr); }
 }
 
-.intro-links { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; margin-top: 1.15rem; }
-.intro-links a { display: inline-block; padding-block: .25rem; }
+.intro-links { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.15rem; }
+
+.intro-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  padding: .5rem .78rem;
+  border: 1px solid var(--divider);
+  border-radius: .55rem;
+  background: light-dark(#f5f7fa, #24262c);
+  color: var(--text);
+  font-size: .95rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.intro-links a:hover { border-color: var(--link); color: var(--link); }
+.intro-links svg { width: 1.1rem; height: 1.1rem; }
+
+.skills {
+  margin-top: clamp(2rem, 4vw, 3rem);
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--divider);
+}
+
+.skills-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(4.75rem, 100%), 1fr));
+  gap: .75rem .45rem;
+  max-width: 35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.skills-list li {
+  display: grid;
+  justify-items: center;
+  gap: .3rem;
+  margin: 0;
+  color: var(--muted);
+  font-size: .86rem;
+  text-align: center;
+}
+
+.skill-mark {
+  display: grid;
+  width: 2.35rem;
+  height: 2.35rem;
+  place-items: center;
+  border-radius: .6rem;
+  background: light-dark(#edf0f4, #2b3037);
+  color: light-dark(#3f4d5e, #d0d9e6);
+  font-size: .84rem;
+  font-weight: 700;
+}
+
+.skill-mark.blue { background: light-dark(#e8f1fc, #223449); color: light-dark(#245489, #b5d6ff); }
+.skill-mark.green { background: light-dark(#e7f3ec, #20372c); color: light-dark(#266246, #a9ddbe); }
+.skill-mark.indigo { background: light-dark(#efedfa, #322b48); color: light-dark(#60528e, #d4c8ff); }
+
 .research-page { max-width: 46rem; }
 .research-page section + section { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--divider); }
 article + article { margin-top: 2rem; }
