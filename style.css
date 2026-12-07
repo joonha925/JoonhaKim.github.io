@@ -220,3 +220,25 @@ footer {
   nav, main { width: calc(100% - 2rem); }
   .profile img { aspect-ratio: 4 / 3; }
 }
+
+html:has(.one-page) { scroll-behavior: smooth; scroll-padding-top: 4.25rem; }
+.one-page header { position: sticky; top: 0; z-index: 2; }
+.one-page nav { font-size: 1.025rem; font-weight: 600; }
+.one-page nav a:hover, .one-page nav a:focus-visible {
+  color: light-dark(#a44d08, #ffb366);
+  text-decoration: none;
+}
+.one-page .home-research {
+  width: 100%;
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--divider);
+}
+
+@media (max-width: 600px) {
+  .one-page nav { gap: .65rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html:has(.one-page) { scroll-behavior: auto; }
+}
