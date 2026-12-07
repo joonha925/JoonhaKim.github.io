@@ -68,7 +68,15 @@ figcaption { margin-top: .5rem; color: #4e6277; font-size: .875rem; }
 }
 
 .button:hover { background: #35495f; color: #fff; }
-.details { margin-top: 3.75rem; }
+.featured, .details {
+  margin-top: 3.75rem;
+  padding-top: 2rem;
+  border-top: 1px solid #e4e8ec;
+}
+
+.featured img { border: 1px solid #e4e8ec; }
+.updates { margin: 0; padding-inline-start: 1.25rem; }
+.updates li + li { margin-top: .85rem; }
 .details section + section { margin-top: 2rem; }
 article + article { margin-top: 1.4rem; }
 .publications { margin: 0; padding-inline-start: 1.25rem; }
@@ -86,7 +94,7 @@ footer {
   nav, main { width: calc(100% - 2rem); }
   nav { justify-content: flex-start; gap: .3rem 1rem; }
   .columns { grid-template-columns: minmax(0, 1fr); }
-  .details { margin-top: 2.5rem; }
+  .featured, .details { margin-top: 2.5rem; }
 }
 
 nav {
